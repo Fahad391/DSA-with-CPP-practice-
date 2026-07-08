@@ -1,2 +1,2 @@
 # DSA-with-CPP-practice-
-In this repo I upload DSA codes I practiced using C++, lab task I completed. This is just for practice.
+In ths Repo I upload codes I practiced during Lab tasks in My 5th Semester Algorithms Course
